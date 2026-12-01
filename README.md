@@ -63,7 +63,7 @@
 🚴‍♂️ Riding my bicycle through the city and countryside  
 🏋️‍♂️ Staying active at the gym and working on my fitness
 
-Adventure, discipline, and freedom are values I live by—whether on a mountain trail or in the world of data.
+Adventure, discipline, and freedom are values I live by-whether on a mountain trail or in the world of data.
 
 ---
 
